@@ -4,20 +4,95 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="d40c2748-9775-4995-9f95-64b86e87233f" name="변경" comment="" />
+    <list default="true" id="d40c2748-9775-4995-9f95-64b86e87233f" name="변경" comment="">
+      <change afterPath="$PROJECT_DIR$/src/Department.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Employee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/FullTimeEmployee.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/PartTimeEmployee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/.." />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000656888" />
+      <entry key="S2" value="1.007396026753834" />
+      <entry key="S5" value="1.3201187470402735" />
+      <entry key="S10" value="2.167308490961465" />
+      <entry key="S30" value="5.25379716148804" />
+      <entry key="S60" value="8.959799438456397" />
+      <entry key="M2" value="13.043460864810687" />
+      <entry key="M5" value="17.120294453459234" />
+      <entry key="M10" value="18.914882517286582" />
+      <entry key="M15" value="19.574982248643277" />
+      <entry key="M30" value="20.2692976718189" />
+      <entry key="H1" value="20.629958756293004" />
+      <entry key="H2" value="20.813788595106498" />
+      <entry key="H4" value="20.906594283632884" />
+      <entry key="D1" value="20.98439051358424" />
+      <entry key="W1" value="20.99776904545568" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="4.372119516849956E-51" />
+      <entry key="MS500" value="8.474974596169113E-11" />
+      <entry key="S2" value="0.0030341329111175206" />
+      <entry key="S5" value="0.09836176657136417" />
+      <entry key="S10" value="0.3163292916544353" />
+      <entry key="S30" value="1.0474794525038185" />
+      <entry key="S60" value="2.454611578011864" />
+      <entry key="M2" value="4.758932653848053" />
+      <entry key="M5" value="7.711145317621826" />
+      <entry key="M10" value="9.180655136137524" />
+      <entry key="M15" value="9.7441910242787" />
+      <entry key="M30" value="10.349525300247004" />
+      <entry key="H1" value="10.668900617545695" />
+      <entry key="H2" value="10.832956395674174" />
+      <entry key="H4" value="10.916101106443115" />
+      <entry key="D1" value="10.9859641676483" />
+      <entry key="W1" value="10.997993586828798" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.234017480385781E-5" />
+      <entry key="MS500" value="0.11744034376107061" />
+      <entry key="S2" value="0.5949315109035226" />
+      <entry key="S5" value="1.2100834306592552" />
+      <entry key="S10" value="2.353276181213215" />
+      <entry key="S30" value="6.2245586425583355" />
+      <entry key="S60" value="11.346089980272895" />
+      <entry key="M2" value="17.744621741646416" />
+      <entry key="M5" value="24.796344838562202" />
+      <entry key="M10" value="28.075012860765856" />
+      <entry key="M15" value="29.304729153498403" />
+      <entry key="M30" value="30.611192275088573" />
+      <entry key="H1" value="31.294936233032008" />
+      <entry key="H2" value="31.644755735804733" />
+      <entry key="H4" value="31.82169374728312" />
+      <entry key="D1" value="31.970186758327483" />
+      <entry key="W1" value="31.995738619132105" />
+    </decayedShown>
   </component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 1,
   "fromUser": false
 }]]></component>
   <component name="ProjectId" id="3Nb72imhLE51U4iF8INOVyYtco3" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
